@@ -1,0 +1,55 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="50" cy="45" r="30" fill="#FF9B5A"/>
+
+  <!-- 왼쪽 귀 -->
+  <polygon points="30,20 25,5 35,15" fill="#FF9B5A"/>
+  <!-- 왼쪽 귀 안쪽 -->
+  <polygon points="30,20 28,12 33,17" fill="#FFB87D"/>
+
+  <!-- 오른쪽 귀 -->
+  <polygon points="70,20 75,5 65,15" fill="#FF9B5A"/>
+  <!-- 오른쪽 귀 안쪽 -->
+  <polygon points="70,20 72,12 67,17" fill="#FFB87D"/>
+
+  <!-- 왼쪽 눈 -->
+  <circle cx="40" cy="40" r="4" fill="#333"/>
+  <circle cx="41" cy="38" r="1.5" fill="#fff"/>
+
+  <!-- 오른쪽 눈 -->
+  <circle cx="60" cy="40" r="4" fill="#333"/>
+  <circle cx="61" cy="38" r="1.5" fill="#fff"/>
+
+  <!-- 코 -->
+  <polygon points="50,50 48,55 52,55" fill="#FF6B9D"/>
+
+  <!-- 입 -->
+  <path d="M 50 55 Q 45 58 40 56" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 50 55 Q 55 58 60 56" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- 몸 -->
+  <ellipse cx="50" cy="75" rx="22" ry="20" fill="#FF9B5A"/>
+
+  <!-- 왼쪽 팔 -->
+  <ellipse cx="30" cy="70" rx="8" ry="15" fill="#FF9B5A" transform="rotate(-20 30 70)"/>
+  <!-- 왼쪽 손 -->
+  <circle cx="23" cy="82" r="6" fill="#FFB87D"/>
+
+  <!-- 오른쪽 팔 -->
+  <ellipse cx="70" cy="70" rx="8" ry="15" fill="#FF9B5A" transform="rotate(20 70 70)"/>
+  <!-- 오른쪽 손 -->
+  <circle cx="77" cy="82" r="6" fill="#FFB87D"/>
+
+  <!-- 왼쪽 다리 -->
+  <ellipse cx="38" cy="92" rx="7" ry="12" fill="#FF9B5A"/>
+  <!-- 왼쪽 발 -->
+  <ellipse cx="38" cy="105" rx="8" ry="5" fill="#FFB87D"/>
+
+  <!-- 오른쪽 다리 -->
+  <ellipse cx="62" cy="92" rx="7" ry="12" fill="#FF9B5A"/>
+  <!-- 오른쪽 발 -->
+  <ellipse cx="62" cy="105" rx="8" ry="5" fill="#FFB87D"/>
+
+  <!-- 꼬리 (추상적) -->
+  <path d="M 70 80 Q 90 75 88 60" stroke="#FF9B5A" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,145 @@
+.dancing-cat-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.dancing-cat {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+}
+
+.dancing-cat.dancing {
+  animation: dance 2s ease-in-out infinite;
+}
+
+.cat-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center;
+  will-change: transform;
+}
+
+/* 춤 애니메이션 */
+@keyframes dance {
+  0% {
+    transform: translateX(0) translateY(0) scale(1) rotateZ(0deg);
+  }
+  10% {
+    transform: translateX(-10px) translateY(-15px) scale(1.05) rotateZ(-5deg);
+  }
+  20% {
+    transform: translateX(10px) translateY(-20px) scale(1.05) rotateZ(5deg);
+  }
+  30% {
+    transform: translateX(-8px) translateY(-10px) scale(1.02) rotateZ(-3deg);
+  }
+  40% {
+    transform: translateX(8px) translateY(0) scale(1) rotateZ(3deg);
+  }
+  50% {
+    transform: translateX(0) translateY(-10px) scale(1.1) rotateZ(0deg);
+  }
+  60% {
+    transform: translateX(-15px) translateY(-8px) scale(1.05) rotateZ(-8deg);
+  }
+  70% {
+    transform: translateX(15px) translateY(-12px) scale(1.05) rotateZ(8deg);
+  }
+  80% {
+    transform: translateX(-5px) translateY(-5px) scale(1.02) rotateZ(-2deg);
+  }
+  90% {
+    transform: translateX(5px) translateY(0) scale(1) rotateZ(2deg);
+  }
+  100% {
+    transform: translateX(0) translateY(0) scale(1) rotateZ(0deg);
+  }
+}
+
+.toggle-button {
+  padding: 0.8rem 1.6rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #FF6B9D 0%, #FF9B5A 100%);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(255, 107, 157, 0.3);
+}
+
+.toggle-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 107, 157, 0.4);
+}
+
+.toggle-button:active {
+  transform: translateY(0);
+}
+
+/* 태블릿 (768px 이하) */
+@media (max-width: 768px) {
+  .dancing-cat {
+    width: 120px;
+    height: 120px;
+  }
+
+  .toggle-button {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+  }
+}
+
+/* 모바일 (480px 이하) */
+@media (max-width: 480px) {
+  .dancing-cat-container {
+    gap: 1.5rem;
+  }
+
+  .dancing-cat {
+    width: 100px;
+    height: 100px;
+  }
+
+  .toggle-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border-radius: 6px;
+  }
+}
+
+/* 큰 화면 (1024px 이상) */
+@media (min-width: 1024px) {
+  .dancing-cat {
+    width: 180px;
+    height: 180px;
+  }
+
+  .dancing-cat-container {
+    gap: 3rem;
+  }
+
+  .toggle-button {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+  }
+}
+
+/* 터치 인터페이스 지원 */
+@media (hover: none) and (pointer: coarse) {
+  .toggle-button {
+    padding: 1rem 1.5rem;
+  }
+
+  .toggle-button:active {
+    background: linear-gradient(135deg, #FF5A8A 0%, #FF8A4A 100%);
+  }
+}
